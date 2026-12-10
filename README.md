@@ -1,47 +1,44 @@
-# Olá, eu sou o Guilherme Matos! 👋
+# Guilherme Matos
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=guilhermecmatos-source&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" height="180em" alt="Github Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=guilhermecmatos-source&layout=compact&langs_count=7&theme=tokyonight" height="180em" alt="Top Languages" />
-</div>
+**IT Technician | IT Support | Network Infrastructure | Web Development | Automation & AI**
 
----
+Desenvolvedor Full Stack e profissional de TI no Brasil, com foco em suporte técnico, redes, infraestrutura, automação e soluções web. Construo aplicações completas, documentadas e preparadas para uso real.
 
-### 🚀 Sobre Mim
+## Areas of Focus
 
-Sou um **Desenvolvedor Full Stack** apaixonado por transformar ideias em código e criar experiências digitais incríveis. Além de programar, tenho um forte interesse por **UI/UX Design**, o que me ajuda a construir interfaces que não são apenas funcionais, mas também intuitivas e bonitas.
+- IT support and technical troubleshooting
+- Network and infrastructure setup
+- Full Stack web development
+- APIs and backend services
+- Automation and artificial intelligence
+- Documentation and system organization
 
-- ⚡ **Foco atual:** Aperfeiçoando minhas habilidades em arquitetura de software e novas tecnologias.
-- 🛠️ **Filosofia:** Código limpo, componentização e performance.
-- 💞️ **Colaboração:** Aberto a participar de projetos open-source e desafios inovadores.
+## Tech Stack
 
----
+**Frontend:** React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind CSS
 
-### 🛠️ Minhas Tecnologias & Ferramentas
+**Backend:** Node.js, Express, Prisma, REST APIs
 
-#### 💻 Front-end & Mobile
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![JavaScript](https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+**Infrastructure:** Docker, MySQL, Git, Linux, Windows, Netlify, Vercel
 
-#### ⚙️ Back-end
-![NodeJS](https://img.shields.io/badge/node.js-%2343853D.svg?style=for-the-badge&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
+**Programming:** Python, TypeScript, JavaScript, PHP
 
-#### 🎨 Design & Ferramentas
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+## Featured Projects
 
----
+- **[GuiTech Digital](https://github.com/guilhermecmatos-source/guitech-digital)** — Plataforma para serviços de tecnologia, suporte técnico, cursos digitais e solicitação de orçamento.
+- **[FleetAI](https://github.com/guilhermecmatos-source/Projeto_Final)** — Sistema full stack de gestão de frotas com Next.js, Node.js, Express, TypeScript e MySQL.
+- **[Nexus AI](https://github.com/guilhermecmatos-source/Projeto)** — Plataforma empresarial full stack para logística, frota, estoque, pedidos e inteligência operacional.
+- **[Backend](https://github.com/guilhermecmatos-source/Backend)** — API backend em TypeScript publicada no Vercel.
 
+## How I Work
 
-### 📫 Vamos nos conectar?
+- Clean, maintainable and documented code
+- Clear separation between frontend, backend and infrastructure
+- Responsive and accessible interfaces
+- Environment variables and secrets kept outside source control
+- Practical Docker workflows and repeatable setup
 
-Se quiser trocar uma ideia sobre desenvolvimento, design ou apenas bater um papo sobre tecnologia, sinta-se à vontade para me chamar!
+## Contact
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilherme-matos-124582399?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-[![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guilherme.c.matos.ofc@gmail.com)
-
+- LinkedIn: [Guilherme Matos](https://www.linkedin.com/in/guilherme-matos-124582399)
+- Email: [guilhermeofcmatos@gmail.com](mailto:guilhermeofcmatos@gmail.com)
